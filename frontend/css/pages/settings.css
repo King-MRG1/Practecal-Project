@@ -1,0 +1,5 @@
+.settings-panel { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.setting-card { display: grid; gap: 8px; min-height: 150px; padding: 18px; border: 2px solid transparent; border-radius: 10px; background: var(--surface); }
+.setting-card:hover { border-color: var(--accent); }
+.setting-card p { margin: 0; color: var(--text); }
+.proposal-label { color: var(--warning); font-size: 12px; font-weight: 700; }

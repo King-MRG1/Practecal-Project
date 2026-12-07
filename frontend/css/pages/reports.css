@@ -1,0 +1,3 @@
+.report-filter { border-radius: 0 0 10px 10px; background: var(--surface-muted); }
+.financial-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.report-chart { margin-top: 12px; background: #e8eef5; }
